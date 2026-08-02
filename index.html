@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Zombie Narrative Visualization</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Eater&family=Cinzel:wght@600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+<body>
+
+    <h1>
+        Which States Would Be Most Vulnerable to a
+        <span class="zombie">Zombie Outbreak?</span>
+    </h1>
+
+    <h2>A Narrative Visualization Using Population Density and Air Traffic</h2>
+
+    <p id="subtitle">
+        Data Source: 2023 U.S. Census & FAA
+    </p>
+    
+    <hr>
+
+    <h3 id="scene-title">
+        Scene 1 of 3
+    </h3>
+
+    <p id="scene-description">
+        Population Density Drives Local Spread
+    </p>
+
+    <div id="chart"></div>
+
+    <div id="tooltip" class="tooltip"></div>
+
+    <hr>
+
+    <div class="button-container">
+        <button id="previous">Previous</button>
+        <button id="next">Next</button>
+    </div>
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

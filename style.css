@@ -1,0 +1,91 @@
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+h1 {
+    color: darkred;
+    text-align: center;
+}
+
+.zombie {
+    font-family: 'Eater', cursive;
+}
+
+h2 {
+    text-align: center;
+    color: #444;
+}
+
+h3 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 16px;
+    color: #666;
+    font-weight: normal;
+}
+
+#scene-description {
+    font-family: 'Cinzel', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: #7a1f1f;
+    margin-top: 12px;
+    margin-bottom: 25px;
+}
+
+p {
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 10px;
+}
+
+#chart {
+    width: 900px;
+    max-width: 100%;
+    height: 500px;
+
+    margin: auto;
+
+    border: none;
+
+    background: white;
+}
+
+.tooltip {
+    position: absolute;
+    visibility: hidden;
+
+    background: white;
+    border: 1px solid black;
+    border-radius: 5px;
+
+    padding: 8px;
+
+    font-size: 12px;
+
+    pointer-events: none;
+    z-index: 10;
+}
+
+.button-container {
+    text-align: center;
+    margin-top: 15px;
+}
+
+button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    background-color: #d9d9d9;
+    color: #777;
+}
+
+button:not(:disabled):hover {
+    background-color: #eeeeee;
+    cursor: pointer;
+}
